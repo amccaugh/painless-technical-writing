@@ -1,6 +1,7 @@
 # What is this?
 - This is a method to help you organize and write a technical paper/proposal as painlessly as possible
-- The way we accomplish this is through an iterative outlining process similar to the [George Whitesides approach](https://github.com/amccaugh/painless-technical-writing/blob/main/Whitesides-ACS-Writing-a-Scientific-Paper.pdf).  
+- The way we accomplish this is through an iterative outlining process similar to the [George Whitesides approach](https://github.com/amccaugh/painless-technical-writing/blob/main/Whitesides-ACS-Writing-a-Scientific-Paper.pdf).
+  - In step 0 you will identify what simple message you want your reader to have learned from your writing
   - In step 1 you will be a topic-generating machine, writing down any idea/topic may need to be in the paper
   - In step 2 you will group similar ideas into approximate sections
   - In step 3 you will focus on arranging the ideas in each section into orderly logical arguments so your outline is a coherent, complete story
@@ -24,6 +25,15 @@
 # Steps 
 
 *The goal is to work on one single step for at least 20 mins at a time, repeatedly until the step is completed.  Resist the urge to skip ahead*
+
+### Step 0: Write down simple "claims": what is the reader going to learn from your paper?
+  - First, write down a *single sentence* that describes the main takeaway your want the person reading your paper to have
+    - Imagine that the reader wants to describe your paper to a colleague, but they don't remember it very clearly -- what would you want them to say/remember?
+    - Think carefully about this! It's going to set the tone for your entire paper
+    - Ideally, it should be a bold, positive claim about the work you've done
+    - Example: "We demonstrated a bipolar power circuit with lower noise than the previous state-of-the-art"
+    - Example: "Using a perturbative algorithm is an effective way to train a hardware neural network"
+  - Next, write down *three sentences* that capture the main results
 
 ### Step 1: Generate topics that may be relevant to the paper
   - Write down any ideas/topics relevant to the paper as its own line under "Scratchpad"
